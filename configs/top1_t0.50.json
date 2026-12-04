@@ -1,0 +1,17 @@
+{
+  "capacity": 8,
+  "theta": 0.5,
+  "w_h": 0.5,
+  "w_p": 0.5,
+  "w_r": 0.0,
+  "branch_width_ratio": 0.5,
+  "branch_min_width": 2,
+  "branch_max_width": 8,
+  "branch_mode": "fixed",
+  "fixed_branch_width": 3,
+  "prune_mode": "cum",
+  "min_life": 0,
+  "pool_mode": "top",
+  "pool_rng_seed": 12345,
+  "gate": "top1"
+}

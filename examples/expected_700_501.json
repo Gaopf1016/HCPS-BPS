@@ -1,0 +1,23 @@
+{
+  "instance": "501.json",
+  "cleaned_json_sha256": "2ca8c15436327f236453473d68838bb4bd81aeb456f9c038488b6f69cbf6032a",
+  "checkpoint_sha256": "30074995d6040cf49f9f6c93beb2c3a83ff7df7d47b663a8123429b20f27fcd0",
+  "greedy_profit": 3473.0,
+  "bps_profit": 3515.0,
+  "config": {
+    "capacity": 8,
+    "theta": 0.0,
+    "w_h": 0.5,
+    "w_p": 0.5,
+    "w_r": 0.0,
+    "branch_width_ratio": 0.5,
+    "branch_min_width": 2,
+    "branch_max_width": 8,
+    "branch_mode": "fixed",
+    "fixed_branch_width": 3,
+    "prune_mode": "cum",
+    "min_life": 0,
+    "pool_mode": "top",
+    "pool_rng_seed": 12345
+  }
+}

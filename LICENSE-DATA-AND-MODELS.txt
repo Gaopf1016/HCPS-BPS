@@ -1,0 +1,13 @@
+The accompanying dataset and supplied model checkpoints are licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+License identifier: CC-BY-4.0
+License terms: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This notice applies to the dataset, model checkpoints and exported experimental
+result data; source code is separately licensed under MIT.
+Attribute the HCPS/BPS dataset/model contributors and link the public record when
+its identifier is assigned. Retain the available version/provenance information,
+link the license and indicate modifications. No endorsement is implied.
+
+The legalcode linked above governs; this notice is not a replacement legal text.
+The final creator list and publication metadata will be supplied before publication.

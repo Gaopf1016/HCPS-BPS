@@ -1,0 +1,9 @@
+# Observed CPU solver environment; platform-specific wheels may differ.
+torch==2.14.1
+numpy==2.5.4
+pandas==3.1.1
+plotly==7.1.0
+sortedcontainers==2.4.0
+matplotlib==3.11.2
+tensorboard==2.21.0
+psutil==7.2.2

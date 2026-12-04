@@ -1,0 +1,19 @@
+{
+  "pages": 18,
+  "references": 46,
+  "equation_labels": 32,
+  "figures": 6,
+  "tables": 8,
+  "undefined_references": false,
+  "overfull_warning_count": 0,
+  "overfull_note": "CAS keyword zero-width box corrected with right-overlap glue; no overfull warnings.",
+  "search_schedules_checked": 1080,
+  "search_validation_failures": 0,
+  "serial_gate_replay_included": false,
+  "framework": "User original figure; manual title edit pending per user request.",
+  "reward_cleanup": "Reward definitions and fixed constants integrated into Section4; candidate interface compressed into Section3; adaptive capacity removed from paper; transfer integrated into Results.",
+  "full_review": "Completed substantive prose, notation, matched search contrasts, resource-cost interpretation and page review. User framework unchanged.",
+  "appendix": false,
+  "primary_efficiency_records": 1200,
+  "scheduling_controls": "Author-confirmed updated40-case non-HCPS columns imported; obsolete HCPS column excluded; current HCPS/BPS measurements used."
+}

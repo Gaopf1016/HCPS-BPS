@@ -1,0 +1,16 @@
+{
+  "n": 40,
+  "mean_rate700": 91.33475050748508,
+  "mean_rate1500": 90.96723846905024,
+  "difference_pp": -0.36751203843483676,
+  "paired_ci95": [
+    -0.6111817943103917,
+    -0.12384228255928192
+  ],
+  "wins": 12,
+  "ties": 0,
+  "losses": 28,
+  "mean_profit700": 3523.125,
+  "mean_profit1500": 3508.925,
+  "note": "Same40 test700 cases, frozen HCPS greedy decoder, only checkpoint changed. Timing not compared under concurrent host load. CI final valid at n40."
+}

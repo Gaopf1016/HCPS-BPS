@@ -1,0 +1,34 @@
+{
+  "version": "0.3.0-prepublication",
+  "date": "2026-12-04",
+  "status": "local prepared; initial push awaiting SSH authorization",
+  "title": "Budget-Configurable Branch Pool Search for Agile Earth Observation Satellite Scheduling",
+  "authors": null,
+  "paper_doi": null,
+  "code_url": "https://github.com/Gaopf1016/HCPS-BPS",
+  "data_doi": null,
+  "code_license": "MIT",
+  "data_license": "CC-BY-4.0",
+  "model_license": "CC-BY-4.0",
+  "license_status": "approved by owner in conversation on 2026-11-28",
+  "method_scope": "Frozen HCPS + budget-configurable Branch Pool Search",
+  "confirmed_author_prefix": [
+    {
+      "position": 1,
+      "name": "Pengfei Gao"
+    },
+    {
+      "position": 2,
+      "name": "Yajing Xu"
+    },
+    {
+      "position": 3,
+      "name": "Bo Xiao",
+      "corresponding": true
+    }
+  ],
+  "remaining_authors_status": "Awaiting supervisor confirmation; no final full author list declared.",
+  "funding": "This work was supported by the National Natural Science Foundation of China (NSFC No.62076031 and No.62076036).",
+  "repository_owner_type": "author personal account",
+  "repository_username": "Gaopf1016"
+}
