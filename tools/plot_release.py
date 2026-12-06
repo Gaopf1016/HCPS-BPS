@@ -104,13 +104,8 @@ for s in SCALES:
  mean,ci=stats(paired);paired_search.append(dict(scale=s,n=40,difference_pp=mean,ci95_low=mean-ci,ci95_high=mean+ci))
 csvout('search_baselines',comparison)
 (GEN/'paired_search_effects.json').write_text(json.dumps(paired_search,indent=2),encoding='utf-8')
-fig,axes=plt.subplots(1,3,figsize=(11,3.6),sharey=True)
-for ax,s in zip(axes,SCALES):
- for prefix,c,m,label_ in [('ungated_reward',colors[1],'o','BPS'),('policy_beam',colors[0],'s','Policy beam'),('sampling',colors[2],'^','Sampling')]:
-  rr=sorted([r for r in comparison if r['scale']==s and r['method'].startswith(prefix)],key=lambda r:r['forwards'])
-  ax.plot([r['forwards']/1000 for r in rr],[r['gain_pp'] for r in rr],marker=m,color=c,label=label_,lw=1.4,ms=4)
- ax.set(title=f'{s} targets',xlabel='Actor evaluations (thousands)');ax.grid(alpha=.2)
-axes[0].set_ylabel('Mean gain over HCPS (pp)');axes[-1].legend(frameon=False,fontsize=8);fig.tight_layout();savefig(fig,'search_baselines')
+from plot_complete_search_comparison import plot as plot_complete_search
+plot_complete_search()
 lines=[r'\begin{tabular}{l rr rr rr}',r'\toprule',r' & \multicolumn{2}{c}{700 targets} & \multicolumn{2}{c}{1000 targets} & \multicolumn{2}{c}{1500 targets} \\',r'Method & Gain (pp) & Forwards & Gain (pp) & Forwards & Gain (pp) & Forwards \\',r'\midrule']
 for method,name in [('ungated_reward_c3',r'BPS $C=3$'),('ungated_reward_c8',r'BPS $C=8$'),('policy_beam_c3',r'Policy beam $C=3$'),('policy_beam_c8',r'Policy beam $C=8$'),('policy_beam_c16',r'Policy beam $C=16$'),('sampling_n4',r'Sampling $M=4$'),('sampling_n8',r'Sampling $M=8$'),('sampling_n16',r'Sampling $M=16$')]:
  rr=[next(r for r in comparison if r['scale']==s and r['method']==method) for s in SCALES];lines.append(name+' & '+' & '.join(f"{r['gain_pp']:.3f} & {r['forwards']:.0f}" for r in rr)+r' \\')
@@ -159,8 +154,11 @@ cap_names={3:"Three",8:"Eight"}
 for cap in [3,8]:
  rr=[r for r in main if r['cap']==cap];macros += [f"\\newcommand{{\\BPSMacro{cap_names[cap]}}}{{{statistics.mean(r['gain_pp'] for r in rr):.3f}}}",f"\\newcommand{{\\BPSWins{cap_names[cap]}}}{{{sum(r['wins'] for r in rr)}}}"]
 tex('statistics',macros)
-save=dict(source_hashes=sources,main_configuration='fixed3,top,cum,age0; theta0; capacities3/8',efficiency_complete=1560,primary_efficiency_records=1200,adaptive_capacity_records_archived=360,serial_gate_replay='ongoing; excluded from tables',statistical_unit='instance; serial repeats averaged within instance',ci='pointwise paired t interval,df39',created='2026-12-03')
+save=dict(source_hashes=sources,main_configuration='fixed3,top,cum,age0; theta0; capacities3/8',efficiency_complete=1560,primary_efficiency_records=1200,adaptive_capacity_records_archived=360,serial_gate_replay='complete390; primary300 in serial_final_20261206',statistical_unit='instance; serial repeats averaged within instance',ci='pointwise paired t interval,df39',created='2026-12-06')
 (GEN/'audit.json').write_text(json.dumps(save,indent=2),encoding='utf-8')
 print('Generated',GEN,'and',FIG)
 print('MECHANISM',json.dumps(mechanism))
 print('SERIAL',json.dumps(serial))
+
+from analyze_serial import main as analyze_serial
+analyze_serial()

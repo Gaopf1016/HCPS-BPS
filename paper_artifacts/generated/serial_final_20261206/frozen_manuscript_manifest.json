@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "status": "scientific-content freeze; final remaining author list and public Zenodo deposit pending",
+  "pdf": "main_final_20261206.pdf",
+  "pdf_sha256": "714b9f4f870e003375788fa3a885595137b188fac22c22e315dfd5136db78c6e",
+  "pages": 18,
+  "figures": 6,
+  "tables": 8,
+  "numbered_equations": 32,
+  "serial_complete": 390,
+  "serial_primary_in_manuscript": 300,
+  "serial_quality_mismatches": 0,
+  "serial_forward_mismatches": 0,
+  "serial_schedule_failures": 0,
+  "absolute_timings": "Latest serial batch replaces earlier resource table;40-case interleaved grid remains separately identified.",
+  "source_sha256": {
+    "main.tex": "1a3b7e7d122860dacc369334798c6c13f278ae1cad3492cce9346d7bad2d36b3",
+    "manuscript.tex": "f55ac7a7b18c94fdeb04eeea39c60258c2758202ad8e9df71b588bfaf7713d64",
+    "budget_introduction.tex": "ade1d4076bd0e7472db4367da4c237ef85e8cf4a76037c0b5f77a26992d29373",
+    "budget_search_method.tex": "a7f00e26ea183ca7439cd0bed097d49e9499a7686749369fa8103c6d40cf5bd7",
+    "hcps_interface_details.tex": "a471f7c44123d91e4948ff9601b1a0f48ee75f3b0a1732eeb6c359c2bed8ee2c",
+    "budget_experiments_results.tex": "c84b157691caf5cb13d1c8fa23ed4995cf09d6522223d844e67d8f4d1db146f3",
+    "references.bib": "674703590f36babbd17861f16493bedca71f0f395edbb1952bf927cb2b0fb941",
+    "figures/hcps_bps_overview_20261204.pdf": "ccff5a194ea5b134223a666053679c9edd8ef6ea376d5951c5c59bf2dceb6041",
+    "generated/serial_final_20261206/comparison.csv": "5d7b8d90a97ece8eeec8e0d634a81eb21b5fe3e4abee88b2fea757463b891d0f",
+    "generated/serial_final_20261206/audit.json": "04b175b29499897397299463fddeabf7f739ca398092946b698060f4dbc0462e",
+    "figures/budget_revision_20261203/search_baselines.pdf": "2313c1671d75f2165203f46fb198693c939d89383e3f5c04ea049873e1b23827"
+  },
+  "search_figure": "BPS C1..16; policy beam C3/8/16; sampling4/8/16; shared BPS C3/8 gain and forwards verified identical"
+}

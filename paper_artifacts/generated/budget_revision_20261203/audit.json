@@ -4539,8 +4539,8 @@
   "efficiency_complete": 1560,
   "primary_efficiency_records": 1200,
   "adaptive_capacity_records_archived": 360,
-  "serial_gate_replay": "ongoing; excluded from tables",
+  "serial_gate_replay": "complete390; primary300 in serial_final_20261206",
   "statistical_unit": "instance; serial repeats averaged within instance",
   "ci": "pointwise paired t interval,df39",
-  "created": "2026-12-03"
+  "created": "2026-12-06"
 }

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "version": "0.3.1-prepublication",
+  "dataset_archives": 30,
+  "dataset_instances": 16500,
+  "checkpoint_count": 10,
+  "dataset_and_checkpoint_hashes_verified": true,
+  "unique_result_provenance_entries": 5247,
+  "duplicate_provenance_entries": 0,
+  "paper_cohort_instances": 400,
+  "serial_replay": 390,
+  "primary_serial": 300,
+  "transfer_per_instance_records": 320,
+  "final_numeric_tables_match_manuscript": true,
+  "plot_regeneration": "passed,including BPS C1..16 and serial resources",
+  "secret_pattern_scan": "passed",
+  "large_model_and_data_binaries_in_git": false,
+  "licenses": {
+    "code": "MIT",
+    "data_models_results": "CC-BY-4.0"
+  },
+  "zenodo_draft": "https://zenodo.org/uploads/24834816",
+  "zenodo_doi": "10.5281/zenodo.24834816",
+  "zenodo_cloud_files": "not verified; authenticated browser unavailable; no publication performed",
+  "pending": [
+    "final remaining author list",
+    "Zenodo upload and authenticated cloud checksum verification",
+    "Zenodo publication when ready"
+  ]
+}

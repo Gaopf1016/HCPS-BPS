@@ -35,11 +35,12 @@ paper_artifacts/ contains quantitative figures, tables and source summaries.
 tools/plot_release.py regenerates the quantitative figures/tables from released
 records. Table2 traditional-control summaries are supplied as CSV with SD and CI.
 
-The current extended serial replay is still running and is excluded from this
-snapshot. Completed serial reference measurements remain included.
+The serial replay is complete:390 executions, all exact profit/forward matches and valid schedules. The paper reports300 gate/fixed-capacity executions;90 adaptive-capacity executions are supporting records. Serial repeats are averaged within instance; current serial seconds are not pooled with earlier timing batches.
 Gain confidence intervals are pointwise paired t intervals over40 instances.
 Resource repeats are averaged within instance. Reused cases are not additional
 independent samples. Traditional control summaries use the author-confirmed
 same40-case cohort; their mean CIs are derived from reported SD.
 Five-worker gate-study timing is distinguished from serial resource measurements.
 
+
+Final paper resources: paper_artifacts/generated/serial_final_20261206/. Search comparison includes BPS capacities1–16; cap3/8/16 are highlighted. tools/plot_release.py regenerates quantitative assets and runs tools/analyze_serial.py. Previous serial resources in budget_revision_20261203 are historical inputs, not the final Table7.

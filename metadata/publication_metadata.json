@@ -1,12 +1,12 @@
 {
-  "version": "0.3.0-prepublication",
-  "date": "2026-12-04",
-  "status": "local prepared; initial push awaiting SSH authorization",
+  "version": "0.3.1-prepublication",
+  "date": "2026-12-06",
+  "status": "GitHub repository synchronized; Zenodo reserved draft, not published",
   "title": "Budget-Configurable Branch Pool Search for Agile Earth Observation Satellite Scheduling",
   "authors": null,
   "paper_doi": null,
   "code_url": "https://github.com/Gaopf1016/HCPS-BPS",
-  "data_doi": null,
+  "data_doi": "10.5281/zenodo.24834816",
   "code_license": "MIT",
   "data_license": "CC-BY-4.0",
   "model_license": "CC-BY-4.0",
@@ -30,5 +30,7 @@
   "remaining_authors_status": "Awaiting supervisor confirmation; no final full author list declared.",
   "funding": "This work was supported by the National Natural Science Foundation of China (NSFC No.62076031 and No.62076036).",
   "repository_owner_type": "author personal account",
-  "repository_username": "Gaopf1016"
+  "repository_username": "Gaopf1016",
+  "data_doi_status": "reserved; not yet registered by publication",
+  "zenodo_draft_url": "https://zenodo.org/uploads/24834816"
 }

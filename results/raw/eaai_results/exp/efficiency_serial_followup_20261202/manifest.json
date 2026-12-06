@@ -1,0 +1,5182 @@
+{
+  "created": "2026-12-02T22:34:00.297619+08:00",
+  "dependency_manifest_sha256": "2e5352f90f3c452e334d41749d432c78a1fb373762214e876799792cfa867681",
+  "predecessor_pid": 40016,
+  "predecessor_create_time": 1796205853.1777503,
+  "jobs": [
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 700,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 700,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1000,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 0,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 9,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 19,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 34,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 0,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c8",
+        "kind": "fixed",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.50",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.5
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.10",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.1
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.010",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.01
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.75",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.75
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c5",
+        "kind": "fixed",
+        "cap": 5,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_gap_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "fixed_c3",
+        "kind": "fixed",
+        "cap": 3,
+        "mode": "gap",
+        "theta": 0.0
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "gate_top1_t0.25",
+        "kind": "gate",
+        "cap": 8,
+        "mode": "top1",
+        "theta": 0.25
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.005",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.005
+      }
+    },
+    {
+      "scale": 1500,
+      "index": 44,
+      "repeat": 1,
+      "stage": "serial_followup",
+      "arm": {
+        "tag": "adaptive_eps0.001",
+        "kind": "adaptive",
+        "cap": 8,
+        "mode": "gap",
+        "theta": 0.0,
+        "epsilon": 0.001
+      }
+    }
+  ],
+  "total": 390,
+  "workers": 1,
+  "torch_threads": 1,
+  "fresh_process_per_run": true,
+  "scripts": {
+    "run_efficiency_serial_followup.py": "65ac83ed1c95f31f4c269a0603e1c94fd0b47d6dc56dbae4551d8f056d31d811",
+    "run_gate_capacity_efficiency.py": "b8d8439bd84cf2b3ad0ae915d4685c3b2f9c6203892b8c61ed4552fc77f85f18",
+    "frozen_core.py": "c9d54a69ae4f9e6ff4bb8f6e9abed3b7daf4017920834d02a69b6f0329b3ee4a",
+    "frozen_signal_gate.py": "73f5b860ca981c269d86a7687f64db8e197e508064f9572838cc13d6934b0c7d"
+  },
+  "scope": "All13 preregistered methods,3 scales,5 fixed instances,2 repeats=390 runs. No outcome-based method selection.",
+  "wait_policy": "Require predecessor complete and original controller exited; fail on failed/stopped or unexpected predecessor death.",
+  "statistics": "Average repeat measurements within instance; five paired instances per scale, not ten independent samples. Replay profits/forwards must equal matching predecessor outputs.",
+  "after_completion": "Stop. No parameter tuning or additional experiments without subsequent user discussion."
+}

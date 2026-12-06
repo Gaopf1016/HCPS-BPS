@@ -10,10 +10,13 @@
   "search_schedules_checked": 1080,
   "search_validation_failures": 0,
   "serial_gate_replay_included": false,
-  "framework": "User original figure; manual title edit pending per user request.",
+  "framework": "Latest user Visio exported as PDF/A and inserted; hcps_bps_overview_20261204.pdf",
   "reward_cleanup": "Reward definitions and fixed constants integrated into Section4; candidate interface compressed into Section3; adaptive capacity removed from paper; transfer integrated into Results.",
-  "full_review": "Completed substantive prose, notation, matched search contrasts, resource-cost interpretation and page review. User framework unchanged.",
+  "full_review": "All18 pages rendered and visually checked; original Visio retained; caption aligns diagram with implementation",
   "appendix": false,
   "primary_efficiency_records": 1200,
-  "scheduling_controls": "Author-confirmed updated40-case non-HCPS columns imported; obsolete HCPS column excluded; current HCPS/BPS measurements used."
+  "scheduling_controls": "Author-confirmed updated40-case non-HCPS columns imported; obsolete HCPS column excluded; current HCPS/BPS measurements used.",
+  "updated": "2026-12-04",
+  "main_pdf": "main.pdf",
+  "table2_statistics": "mean +/- SD and pointwise95% t CI;70 cells"
 }

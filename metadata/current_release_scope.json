@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0-prepublication",
-  "date": "2026-12-04",
+  "version": "0.3.1-prepublication",
+  "date": "2026-12-06",
   "method": "Branch Pool Search",
   "defaults": {
     "capacity": 8,
@@ -18,6 +18,8 @@
     "pool_mode": "top",
     "pool_rng_seed": 12345
   },
-  "raw_files": 4654,
-  "serial_followup": "Ongoing batch excluded; completed serial reference included."
+  "raw_files": 5247,
+  "serial_followup": "complete390;300 primary and90 adaptive support; all matched",
+  "search_figure": "BPS capacity1 through16",
+  "transfer_per_instance_records": 320
 }
