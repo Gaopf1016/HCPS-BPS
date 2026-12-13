@@ -19,12 +19,9 @@
     "code": "MIT",
     "data_models_results": "CC-BY-4.0"
   },
-  "zenodo_draft": "https://zenodo.org/uploads/24834816",
   "zenodo_doi": "10.5281/zenodo.24834816",
-  "zenodo_cloud_files": "not verified; authenticated browser unavailable; no publication performed",
-  "pending": [
-    "final remaining author list",
-    "Zenodo upload and authenticated cloud checksum verification",
-    "Zenodo publication when ready"
-  ]
+  "zenodo_cloud_files": "45 files uploaded; six updated file MD5 values matched local release on 2026-12-13; public record HTTP 200 verified after user publication.",
+  "pending": [],
+  "documentation_updated": "2026-12-13",
+  "zenodo_record_url": "https://zenodo.org/records/24834816"
 }

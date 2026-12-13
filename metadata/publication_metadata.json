@@ -1,9 +1,15 @@
 {
   "version": "0.3.1-prepublication",
   "date": "2026-12-06",
-  "status": "GitHub repository synchronized; Zenodo reserved draft, not published",
+  "status": "Zenodo data record published; GitHub documentation synchronized with the confirmed author list.",
   "title": "Budget-Configurable Branch Pool Search for Agile Earth Observation Satellite Scheduling",
-  "authors": null,
+  "authors": [
+    "Pengfei Gao",
+    "Yajing Xu",
+    "Bo Xiao",
+    "Kangning Du",
+    "Peiran Song"
+  ],
   "paper_doi": null,
   "code_url": "https://github.com/Gaopf1016/HCPS-BPS",
   "data_doi": "10.5281/zenodo.24834816",
@@ -25,12 +31,21 @@
       "position": 3,
       "name": "Bo Xiao",
       "corresponding": true
+    },
+    {
+      "position": 4,
+      "name": "Kangning Du"
+    },
+    {
+      "position": 5,
+      "name": "Peiran Song"
     }
   ],
-  "remaining_authors_status": "Awaiting supervisor confirmation; no final full author list declared.",
   "funding": "This work was supported by the National Natural Science Foundation of China (NSFC No.62076031 and No.62076036).",
   "repository_owner_type": "author personal account",
   "repository_username": "Gaopf1016",
-  "data_doi_status": "reserved; not yet registered by publication",
-  "zenodo_draft_url": "https://zenodo.org/uploads/24834816"
+  "data_doi_status": "published; public record verified 2026-12-13",
+  "authors_status": "Five-author order confirmed; Peiran Song contributions confirmed 2026-12-13.",
+  "documentation_updated": "2026-12-13",
+  "zenodo_record_url": "https://zenodo.org/records/24834816"
 }

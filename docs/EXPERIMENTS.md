@@ -25,7 +25,8 @@ The frozen solver's executable statements are preserved, with portable paths,
 explicit paper defaults and development comments removed. Framework artwork
 and the manuscript are maintained separately from quantitative reproduction.
 Repository: https://github.com/Gaopf1016/HCPS-BPS
-Reserved data DOI:10.5281/zenodo.24834816 (Zenodo draft; not yet published).
-The final remaining author list and any article identifier await confirmation.
+Dataset DOI: https://doi.org/10.5281/zenodo.24834816
+Authors: Pengfei Gao, Yajing Xu, Bo Xiao, Kangning Du, Peiran Song. Bo Xiao is the corresponding author.
+The accompanying manuscript is being prepared for journal submission; an article DOI will be added when available.
 
 Final paper resources: paper_artifacts/generated/serial_final_20261206/. Search comparison includes BPS capacities1–16; cap3/8/16 are highlighted. tools/plot_release.py regenerates quantitative assets and runs tools/analyze_serial.py. Previous serial resources in budget_revision_20261203 are historical inputs, not the final Table7.
